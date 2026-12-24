@@ -271,6 +271,3 @@ SAP_TRANSFER_IN_PROGRESS
 * **Tangible engineering impact:** Parallel page processing and token/context optimization reduced 100-page PDF processing cost from **~$5.00 to ~$2.30 (~54%)** and runtime from **14 min to 6 min (~57%)**.
 
 ---
-
-**Author:** Halil Olcay  
-**Focus Areas:** Applied AI Engineering · Multi-Agent Systems · OpenAI Responses API · Document Intelligence · Human-in-the-Loop Workflows · SAP Integration · Excel Automation · Performance & Cost Optimization
