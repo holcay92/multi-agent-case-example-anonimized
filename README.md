@@ -2,11 +2,6 @@
 
 > **An anonymized engineering case study** describing a production-oriented, three-agent AI workflow for document understanding, Excel generation, rule-based validation, explicit user approval, and controlled SAP integration.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![AI](https://img.shields.io/badge/AI-LLM%20Applications-purple)
-![Architecture](https://img.shields.io/badge/Architecture-3%20Agents-orange)
-![Workflow](https://img.shields.io/badge/Workflow-Human--in--the--Loop-success)
-![Project](https://img.shields.io/badge/Project-Anonymized%20Case%20Study-lightgrey)
 
 ---
 
